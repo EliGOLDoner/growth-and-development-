@@ -61,6 +61,11 @@ growth-and-development/
 1. Use [co-writing product docs](co-writing-product-docs.md) to record the problem, metrics, and trade-offs.
 2. Copy the outcomes and decisions into your [impact log](impact-log-and-receipts.md).
 
+## Examples
+
+- [Sample impact log entry](examples/sample-impact-log-entry.md)
+- [Sample review summary](examples/sample-review-summary.md)
+
 ## Principles
 
 - **Evidence over memory.** Log results as they happen.
