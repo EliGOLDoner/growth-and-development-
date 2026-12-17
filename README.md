@@ -37,6 +37,8 @@ growth-and-development/
 | [Co-writing product docs](co-writing-product-docs.md) | Recording problems, metrics, and trade-offs with product, business, and engineering | Cross-functional teams |
 | [OKR and SMART alignment](okr-and-smart-alignment.md) | Linking your goals to team and company goals | Everyone |
 | [Review cycle prep](review-cycle-prep.md) | Getting ready for a review and telling the story | Everyone |
+| [One-on-one agenda](one-on-one-agenda.md) | A recurring 1:1 template that pulls from your logs and plans | Managers and team members |
+
 
 ## Suggested paths
 
